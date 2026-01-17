@@ -1,0 +1,8 @@
+{
+  "" : {
+    "pch" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary-Bridging-header.pch"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/SettingsView.swift" : {
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.__XCPREVIEW_THUNKSUFFIX__.preview-thunk.o"
+  }
+}

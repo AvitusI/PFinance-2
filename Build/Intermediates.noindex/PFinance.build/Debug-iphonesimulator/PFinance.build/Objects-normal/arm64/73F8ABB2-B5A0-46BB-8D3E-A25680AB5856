@@ -1,0 +1,8 @@
+{
+  "" : {
+    "pch" : "/Users/macmini/Downloads/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary-Bridging-header.pch"
+  },
+  "/Users/macmini/Downloads/PFinance-2/PFinance/View/DashboardView.swift" : {
+    "object" : "/Users/macmini/Downloads/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.__XCPREVIEW_THUNKSUFFIX__.preview-thunk.o"
+  }
+}

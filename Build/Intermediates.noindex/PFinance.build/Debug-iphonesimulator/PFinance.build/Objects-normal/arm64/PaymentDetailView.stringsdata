@@ -1,0 +1,24 @@
+{
+  "source": "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/PaymentDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Memo",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Payment Details",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 99
+        }
+      }
+    ]
+  },
+  "version": 1
+}

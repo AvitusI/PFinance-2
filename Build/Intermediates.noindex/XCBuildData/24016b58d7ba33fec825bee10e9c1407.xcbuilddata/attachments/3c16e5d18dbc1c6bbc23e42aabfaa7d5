@@ -1,0 +1,159 @@
+{
+  "" : {
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary.dia",
+    "emit-module-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary-emit-module.dia",
+    "pch" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinance-primary.swiftdeps"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/Extension/Date+Ext.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/Date+Ext~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/Extension/NumberFormatter+Ext.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/NumberFormatter+Ext~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/Model/PaymentActivity.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentActivity~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/PFinanceApp.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PFinanceApp~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/BlankView.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/BlankView~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/DashboardView.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/DashboardView~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/KeyboardAdaptive.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/KeyboardAdaptive~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/PaymentDetailView.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailView~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/PaymentFormView.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormView~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/RootView.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/RootView~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/View/SettingsView.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/ViewModel/PaymentDetailViewModel.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentDetailViewModel~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/ViewModel/PaymentFormViewModel.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/PaymentFormViewModel~partial.swiftmodule"
+  },
+  "/Volumes/MyDrive/xcode/PFinance-2/PFinance/ViewModel/ThemeManager.swift" : {
+    "const-values" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.swiftconstvalues",
+    "dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.d",
+    "diagnostics" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.dia",
+    "index-unit-output-path" : "/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.o",
+    "llvm-bc" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.bc",
+    "object" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.o",
+    "swift-dependencies" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager.swiftdeps",
+    "swiftmodule" : "/Volumes/MyDrive/xcode/PFinance-2/Build/Intermediates.noindex/PFinance.build/Debug-iphonesimulator/PFinance.build/Objects-normal/arm64/ThemeManager~partial.swiftmodule"
+  }
+}
